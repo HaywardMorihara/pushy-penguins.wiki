@@ -1,8 +1,14 @@
-ToDo:
-https://github.com/HaywardMorihara/pushy-penguins/issues
-Goals:
-Make an end-to-end game (code, art, music) Share with Charlie, see what he’s doing blog.ccopprell.com 
-Release it to stores or web?
+# "Pushy Penguins" Project
+
+## Goals:
+- Make an end-to-end game (code, art, music) 
+- Release it on the PlayStore and/or online
+
+## Concept:
+- Pushy Penguins-esque hectic, survival game
+- Setting?
+
+Share with Charlie, see what he’s doing blog.ccopprell.com 
 Multiplayer?
 Iterations:
 Single Player Desktop
