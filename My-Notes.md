@@ -1,16 +1,12 @@
 # "Pushy Penguins" Project
+**TODO** Put this in README?
 
-## Goals:
-Develop & release an end-to-end game (code, art, music) 
+## Goals/Scope:
+Develop & release an end-to-end game (code, art, music) in 2020
 ### Why Am I Doing This?
-Because I want to better understand all the parts of 
-### Scope
-### Intermediate Deadlines
-
-What is north star? Why am I doing this? What is the goal?
-Scope? When does this project end? How many hours do I think it will take?
- I think I'd need ~160 hours (20 8 hr days) to produce something I'm thinking about. How can I get in that many hours in a year? 
-Set intermediate deadlines
+1. Because I want to better understand all the parts of developing a game. What I like, how long it takes to do the different parts, learn how to use LibGDX, learn how to do the networking controllers...
+2. Because I want a small game to develop to completion.
+3. Because I think Pushy Penguins is a fun, simple game that can be played with other people.
 
 ## Tools:
 - Java on [LibGDX](https://github.com/libgdx/libgdx/wiki)
