@@ -1,8 +1,16 @@
 # "Pushy Penguins" Project
 
 ## Goals:
-- Make an end-to-end game (code, art, music) 
-- Release it on the PlayStore and/or online
+Develop & release an end-to-end game (code, art, music) 
+### Why Am I Doing This?
+Because I want to better understand all the parts of 
+### Scope
+### Intermediate Deadlines
+
+What is north star? Why am I doing this? What is the goal?
+Scope? When does this project end? How many hours do I think it will take?
+ I think I'd need ~160 hours (20 8 hr days) to produce something I'm thinking about. How can I get in that many hours in a year? 
+Set intermediate deadlines
 
 ## Tools:
 - Java on [LibGDX](https://github.com/libgdx/libgdx/wiki)
